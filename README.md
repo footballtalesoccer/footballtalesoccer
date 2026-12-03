@@ -1,37 +1,36 @@
 <div align="center">
 
-# ⚽ Football Tale
+# Football Tale
 
-**The Beautiful Game Deserves Beautiful Analysis.**
+**Soccer gear guides, World Cup 2026 coverage and football stories, explained in plain English.**
 
-[![Official Website](https://img.shields.io/badge/Website-footballtale.com-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://footballtale.com/)
-[![Substack Publication](https://img.shields.io/badge/Substack-Football%20Tale-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://footballtale.substack.com/)
-[![DEV Community](https://img.shields.io/badge/DEV.to-footballtalesoccer-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/footballtalesoccer)
-[![Hashnode Blog](https://img.shields.io/badge/Hashnode-@footballtale-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://hashnode.com/@footballtale)
-[![Linktree Hub](https://img.shields.io/badge/Linktree-footballtale-43E660?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/footballtale)
+[![Website](https://img.shields.io/badge/Website-footballtale.com-108081?style=for-the-badge)](https://footballtale.com/)
 
 </div>
 
----
+## About
 
-### 📖 About Football Tale
+Football Tale ([footballtale.com](https://footballtale.com/)) is an independent soccer site for players, parents and fans. We write buying and sizing guides for cleats, balls, jerseys and training gear, practical World Cup 2026 guides, and longer reads on football history, books and culture.
 
-[Football Tale](https://footballtale.com/) is an independent digital publication dedicated to deep-dive football storytelling, modern tactical analytics, and engineering-grade boot lab evaluations. We break down the geometric architecture of elite European systems, player tracking physics, and the historical narratives leading into the 2026 FIFA World Cup.
+## Popular guides
 
-### 🔬 Core Editorial & Research Pillars
+- [World Cup 2026 tickets: how to buy, prices and availability](https://footballtale.com/world-cup-ticket-guide-how-to-buy-prices-availability/)
+- [How to watch the World Cup: streaming guide for every country](https://footballtale.com/how-to-watch-world-cup-streaming-guide-for-every-country/)
+- [World Cup 2026 stadium guide: all 16 venues](https://footballtale.com/world-cup-2026-stadium-guide-all-16-venues-explained/)
+- [Soccer field dimensions: official sizes in yards and meters](https://footballtale.com/soccer-field-dimensions/)
+- [Size 5 soccer ball: official specs, ages and buying tips](https://footballtale.com/size-5-soccer-ball/)
+- [Size 3 soccer ball: best picks and sizing for under-8s](https://footballtale.com/size-3-soccer-ball/)
+- [Best adidas soccer cleats: Predator, X or Copa](https://footballtale.com/best-adidas-soccer-cleats-perfect-balance-of-performance-and-style/)
+- [Soccer cleats for turf](https://footballtale.com/soccer-cleats-for-turf/)
+- [History of World Cup winners, 1930 to 2022](https://footballtale.com/history-of-world-cup-winners-1930-2022/)
+- [Messi vs Ronaldo: which biography tells the real story](https://footballtale.com/messi-vs-ronaldo-books-which-biography-tells-the-real-story/)
 
-- 🧠 **[Tactical Masterclasses & Pressing Blueprints](https://footballtale.com/):** Counter-pressing triggers, 3-2 rest-defense shapes, and spatial pitch control.
-- 👟 **[Football Cleats Lab & Gear Testing](https://footballtale.com/category/soccer-cleats/):** Stud rotational friction, soleplate torsion stiffness, and wet vs. dry upper grip metrics.
-- 🏆 **[FIFA World Cup 2026 Intelligence Hub](https://footballtale.com/category/world-cup/):** Venue logistics, qualifying trajectories, and tournament tactical theory.
+## Find us elsewhere
 
-### 🌐 Official Platforms & Networks
-
-- 🌐 **Primary Portal:** [footballtale.com](https://footballtale.com/)
-- 📬 **Tactical Newsletter:** [Football Tale on Substack](https://footballtale.substack.com/)
-- 💻 **Open Source Lab:** [football-tactics-and-boot-lab](https://github.com/footballtalesoccer/football-tactics-and-boot-lab)
-- 📝 **Technical Writing:** [DEV Community](https://dev.to/footballtalesoccer) & [Hashnode](https://hashnode.com/@footballtale)
-
----
-<div align="center">
-  <sub>Built with passion for matchday tacticians, boot purists, and the beautiful game.</sub>
-</div>
+- [Medium](https://medium.com/@footballtale.soccer)
+- [Blog](https://footballtalesoccer.blogspot.com/)
+- [Tumblr](https://www.tumblr.com/football-tale)
+- [Flipboard](https://flipboard.com/@footballtale)
+- [Wakelet](https://wakelet.com/@FootballtaleSoccer35810)
+- [Padlet](https://padlet.com/footballtalesoccer)
+- [Linktree](https://linktr.ee/footballtale)
